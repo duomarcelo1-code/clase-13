@@ -906,6 +906,10 @@ h1,h2,h3,h4,h5{
     transition: opacity 0.4s ease, transform 0.4s ease;
 }
 
+.popup.popup-error{
+    background-color: #dc3545;
+}
+
 .popup.hide{
     opacity: 0;
     transform: translate(-50%,-50%) scale(0.95);
@@ -923,6 +927,13 @@ h1,h2,h3,h4,h5{
         transform: translate(-50%,-50%);
     }
 
+}
+
+/* ============= ACCESO DENEGADO ============ */
+
+.acceso-denegado-texto{
+    color: white;
+    margin-bottom: 30px;
 }
 
 /* ================= LOGIN ================= */
@@ -1009,4 +1020,502 @@ body{
 
 #empresa{
     margin-top:auto;
+}
+
+/* ================================================= */
+/* ================= PANEL ADMIN =================== */
+/* ================================================= */
+
+
+/* ========================= */
+/* CONTENEDOR */
+/* ========================= */
+
+.admin-container{
+    width: 92%;
+    max-width: 1250px;
+    margin: auto;
+    padding: 170px 0 80px;
+}
+
+
+/* ========================= */
+/* PANEL */
+/* ========================= */
+
+.admin-panel{
+    background-color: rgba(255,255,255,0.94);
+    backdrop-filter: blur(10px);
+    border-radius: 28px;
+    padding: 35px 40px 40px;
+    box-shadow: 0px 15px 40px rgba(0,0,0,0.30);
+}
+
+
+/* ================================================= */
+/* ================== ENCABEZADO =================== */
+/* ================================================= */
+
+.admin-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding-bottom: 25px;
+    border-bottom: 2px solid rgba(62,120,143,0.15);
+}
+
+
+/* ========================= */
+/* TITULO */
+/* ========================= */
+
+.admin-titulo{
+    color: rgb(45,55,72);
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.admin-titulo i{
+    color: rgb(62,120,143);
+    margin-right: 10px;
+}
+
+
+/* ========================= */
+/* SUBTITULO */
+/* ========================= */
+
+.admin-subtitulo{
+    color: rgb(100,116,139);
+    font-size: 15px;
+    margin: 0;
+}
+
+.admin-subtitulo span{
+    color: rgb(62,120,143);
+    font-weight: 600;
+    font-style: normal;
+}
+
+
+/* ========================= */
+/* BOTON SALIR */
+/* ========================= */
+
+.btn-salir{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 22px;
+    border-radius: 50px;
+    border: 2px solid rgba(220,53,69,0.45);
+    color: #dc3545;
+    background-color: transparent;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.btn-salir:hover{
+    background-color: #dc3545;
+    border-color: #dc3545;
+    color: white;
+}
+
+
+/* ================================================= */
+/* ==================== LAYOUT ===================== */
+/* ================================================= */
+
+.admin-layout{
+    display: flex;
+    align-items: flex-start;
+    gap: 28px;
+    margin-top: 28px;
+}
+
+
+/* ================================================= */
+/* ================= FORMULARIO ==================== */
+/* ================================================= */
+
+.admin-form-card{
+    width: 360px;
+    flex-shrink: 0;
+    background-color: rgb(248,250,252);
+    border: 1px solid rgba(62,120,143,0.15);
+    border-radius: 22px;
+    padding: 26px;
+    position: sticky;
+    top: 30px;
+}
+
+
+/* ========================= */
+/* MODO EDICION */
+/* ========================= */
+
+.admin-form-editando{
+    background-color: rgba(255,209,102,0.12);
+    border-color: rgba(255,209,102,0.65);
+}
+
+
+/* ========================= */
+/* TITULO */
+/* ========================= */
+
+.admin-form-titulo{
+    color: rgb(45,55,72);
+    font-size: 20px;
+    margin-bottom: 22px;
+}
+
+.admin-form-titulo i{
+    color: rgb(62,120,143);
+    margin-right: 8px;
+}
+
+.admin-form-editando .admin-form-titulo i{
+    color: #b07d00;
+}
+
+
+/* ========================= */
+/* CAMPOS */
+/* ========================= */
+
+.admin-campo{
+    margin-bottom: 18px;
+}
+
+.admin-campo label{
+    display: block;
+    color: rgb(45,55,72);
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 7px;
+}
+
+.admin-campo input,
+.admin-campo textarea{
+    width: 100%;
+    padding: 12px 16px;
+    border: 2px solid rgba(62,120,143,0.18);
+    border-radius: 14px;
+    background-color: white;
+    color: rgb(45,55,72);
+    outline: none;
+    font-family: "Inter", sans-serif;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.admin-campo textarea{
+    resize: none;
+    line-height: 1.6;
+}
+
+.admin-campo input:focus,
+.admin-campo textarea:focus{
+    border-color: rgb(62,120,143);
+    box-shadow: 0px 0px 0px 4px rgba(62,120,143,0.10);
+}
+
+
+/* ========================= */
+/* BOTONES */
+/* ========================= */
+
+.admin-form-botones{
+    display: flex;
+    gap: 10px;
+    margin-top: 22px;
+}
+
+.btn-guardar,
+.btn-cancelar{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 15px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-guardar{
+    flex: 1;
+    background-color: rgb(62,120,143);
+    color: white;
+    box-shadow: 0px 5px 15px rgba(62,120,143,0.35);
+}
+
+.btn-guardar:hover{
+    background-color: rgb(48,98,118);
+    color: white;
+    transform: translateY(-2px);
+}
+
+.btn-cancelar{
+    background-color: rgb(237,242,247);
+    color: rgb(100,116,139);
+}
+
+.btn-cancelar:hover{
+    background-color: rgb(226,232,240);
+    color: rgb(71,85,105);
+}
+
+
+/* ================================================= */
+/* ==================== LISTA ====================== */
+/* ================================================= */
+
+.admin-lista{
+    flex: 1;
+    min-width: 0;
+}
+
+
+/* ========================= */
+/* BUSCADOR */
+/* ========================= */
+
+.admin-buscador{
+    position: relative;
+    margin-bottom: 18px;
+}
+
+.admin-buscador i{
+    position: absolute;
+    left: 18px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: rgb(148,163,184);
+}
+
+.admin-buscador input{
+    width: 100%;
+    padding: 12px 18px 12px 46px;
+    border: 2px solid rgba(62,120,143,0.18);
+    border-radius: 50px;
+    background-color: rgb(248,250,252);
+    color: rgb(45,55,72);
+    outline: none;
+    font-family: "Inter", sans-serif;
+    transition: 0.3s;
+}
+
+.admin-buscador input:focus{
+    border-color: rgb(62,120,143);
+    background-color: white;
+}
+
+
+/* ================================================= */
+/* ==================== TABLA ====================== */
+/* ================================================= */
+
+.admin-tabla-wrapper{
+    background-color: rgb(248,250,252);
+    border-radius: 20px;
+    overflow-x: auto;
+    border: 1px solid rgba(62,120,143,0.12);
+}
+
+.admin-tabla{
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 560px;
+}
+
+
+/* ========================= */
+/* CABECERA */
+/* ========================= */
+
+.admin-tabla thead th{
+    background-color: rgba(135,206,235,0.25);
+    color: rgb(45,55,72);
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    padding: 15px 18px;
+    white-space: nowrap;
+}
+
+
+/* ========================= */
+/* FILAS */
+/* ========================= */
+
+.admin-tabla tbody tr{
+    border-bottom: 1px solid rgba(62,120,143,0.10);
+    transition: 0.25s;
+}
+
+.admin-tabla tbody tr:last-child{
+    border-bottom: none;
+}
+
+.admin-tabla tbody tr:hover{
+    background-color: rgba(135,206,235,0.14);
+}
+
+.admin-tabla td{
+    padding: 15px 18px;
+    color: rgb(71,85,105);
+    font-size: 15px;
+    vertical-align: middle;
+}
+
+
+/* ========================= */
+/* CELDAS */
+/* ========================= */
+
+.admin-celda-id{
+    color: rgb(148,163,184) !important;
+    font-weight: 600;
+    font-size: 14px;
+    width: 60px;
+}
+
+.admin-celda-titulo{
+    color: rgb(45,55,72) !important;
+    font-weight: 600;
+    min-width: 180px;
+}
+
+.admin-celda-cuerpo{
+    line-height: 1.5;
+    max-width: 340px;
+}
+
+
+/* ========================= */
+/* ACCIONES */
+/* ========================= */
+
+.admin-celda-acciones{
+    white-space: nowrap;
+    width: 110px;
+}
+
+.admin-celda-acciones form{
+    display: inline-block;
+    margin: 0;
+}
+
+.btn-accion{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 12px;
+    margin-left: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-editar{
+    background-color: rgba(255,209,102,0.35);
+    color: #b07d00;
+}
+
+.btn-editar:hover{
+    background-color: #ffd166;
+    color: #7a5600;
+    transform: translateY(-2px);
+}
+
+.btn-borrar{
+    background-color: rgba(220,53,69,0.14);
+    color: #dc3545;
+}
+
+.btn-borrar:hover{
+    background-color: #dc3545;
+    color: white;
+    transform: translateY(-2px);
+}
+
+
+/* ========================= */
+/* ESTADO VACIO */
+/* ========================= */
+
+.admin-vacio{
+    text-align: center;
+    padding: 55px 20px;
+    color: rgb(148,163,184);
+}
+
+.admin-vacio i{
+    font-size: 55px;
+    color: rgba(62,120,143,0.35);
+    display: block;
+    margin-bottom: 15px;
+}
+
+.admin-vacio h5{
+    color: rgb(71,85,105);
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.admin-vacio p{
+    font-size: 15px;
+    margin: 0;
+}
+
+
+/* ================================================= */
+/* ============== RESPONSIVE ADMIN ================= */
+/* ================================================= */
+
+@media(max-width:992px){
+
+    .admin-layout{
+        flex-direction: column;
+    }
+
+    .admin-form-card{
+        width: 100%;
+        position: static;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .admin-container{
+        width: 95%;
+        padding-top: 140px;
+    }
+
+    .admin-panel{
+        padding: 25px 20px 30px;
+    }
+
+    .admin-header{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .admin-titulo{
+        font-size: 22px;
+    }
+
 }

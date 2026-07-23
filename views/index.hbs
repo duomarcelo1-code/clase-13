@@ -635,98 +635,40 @@
     <div class="accordion accordion-flush"
          id="accordionPromos">
 
-        <!-- ITEM 1 -->
+        <!-- ITEMS CARGADOS DESDE EL PANEL DE ADMIN -->
 
-        <div class="accordion-item">
+        {{#each promociones}}
 
-            <h2 class="accordion-header">
+            <div class="accordion-item">
 
-                <button class="accordion-button collapsed"
-                        type="button"
-                        data-bs-toggle="collapse"
-                        data-bs-target="#promoUno">
+                <h2 class="accordion-header">
 
-                    ✈️ 2x1 en vuelos a Brasil
+                    <button class="accordion-button collapsed"
+                            type="button"
+                            data-bs-toggle="collapse"
+                            data-bs-target="#promo{{this.id}}">
 
-                </button>
+                        {{this.titulo}}
 
-            </h2>
+                    </button>
 
-            <div id="promoUno"
-                 class="accordion-collapse collapse"
-                 data-bs-parent="#accordionPromos">
+                </h2>
 
-                <div class="accordion-body">
+                <div id="promo{{this.id}}"
+                     class="accordion-collapse collapse"
+                     data-bs-parent="#accordionPromos">
 
-                    Promo exclusiva para viajar en pareja.
+                    <div class="accordion-body">
 
-                </div>
+                        {{this.cuerpo}}
 
-            </div>
-
-        </div>
-
-        <!-- ITEM 2 -->
-
-        <div class="accordion-item">
-
-            <h2 class="accordion-header">
-
-                <button class="accordion-button collapsed"
-                        type="button"
-                        data-bs-toggle="collapse"
-                        data-bs-target="#promoDos">
-
-                    🏔️ 40% OFF en Bariloche
-
-                </button>
-
-            </h2>
-
-            <div id="promoDos"
-                 class="accordion-collapse collapse"
-                 data-bs-parent="#accordionPromos">
-
-                <div class="accordion-body">
-
-                    Incluye hotel premium y excursiones.
+                    </div>
 
                 </div>
 
             </div>
 
-        </div>
-
-        <!-- ITEM 3 -->
-
-        <div class="accordion-item">
-
-            <h2 class="accordion-header">
-
-                <button class="accordion-button collapsed"
-                        type="button"
-                        data-bs-toggle="collapse"
-                        data-bs-target="#promoTres">
-
-                    🌴 Caribe Todo Incluido
-
-                </button>
-
-            </h2>
-
-            <div id="promoTres"
-                 class="accordion-collapse collapse"
-                 data-bs-parent="#accordionPromos">
-
-                <div class="accordion-body">
-
-                    7 noches all inclusive en resorts frente al mar.
-
-                </div>
-
-            </div>
-
-        </div>
+        {{/each}}
 
     </div>
 

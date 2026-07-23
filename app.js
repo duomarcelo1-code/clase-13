@@ -35,14 +35,14 @@ app.use(session({
 
 secured = async (req, res, next) => {
   try {
-    console.log(req.session.id_usuario);
     if(req.session.id_usuario){
       next();
     } else {
-      res.redirect('/admin/login');
+      res.status(403).render('acceso-denegado', { layout: 'admin/layout' });
     }
   } catch (error) {
     console.error(error);
+    next(error);
   }
 }
 
